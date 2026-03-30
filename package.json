@@ -1,0 +1,38 @@
+{
+  "name": "@qoder/weather-mcp",
+  "version": "1.0.0",
+  "description": "Weather query MCP tool for retrieving current weather and forecasts",
+  "type": "module",
+  "main": "scripts/weather_server.py",
+  "bin": {
+    "weather-mcp": "scripts/weather_server.py"
+  },
+  "scripts": {
+    "start": "python3 scripts/weather_server.py",
+    "dev": "python3 scripts/weather_server.py"
+  },
+  "keywords": [
+    "mcp",
+    "weather",
+    "forecast",
+    "temperature",
+    "climate"
+  ],
+  "author": "Qoder",
+  "license": "MIT",
+  "engines": {
+    "python": ">=3.9"
+  },
+  "mcp": {
+    "tools": [
+      {
+        "name": "get_current_weather",
+        "description": "Get current weather conditions for a city"
+      },
+      {
+        "name": "get_weather_forecast",
+        "description": "Get weather forecast for a city"
+      }
+    ]
+  }
+}
